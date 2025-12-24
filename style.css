@@ -1,0 +1,81 @@
+body{
+    background-image:linear-gradient(to bottom right, rgb(213, 28, 127), rgb(125, 6, 125)30%, rgb(12, 51, 129));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#one{
+    color: rgb(244, 237, 237);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    margin-left: 100px;
+    margin-top:90px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    margin-left: 530px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -45px;
+}
+#two{
+    border: rgb(243, 238, 238) 2px solid;
+    background-color: rgb(237, 232, 232);
+    padding: 2px 15px 2px 15px;
+    color: rgb(125, 6, 125);
+    font-weight: bold;
+    border-radius: 80px;
+    margin-top: -05px;
+}
+li{
+    margin-left: 40px;
+    color: rgb(245, 238, 238);
+}
+#three{
+    margin-left: 1000px;
+    font-size: 50px;
+    color: rgb(247, 242, 242);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#four{
+    margin-left: 870px;
+    font-size: 30px;
+    color: rgb(243, 237, 237);
+    margin-top: -20px;
+    letter-spacing: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#five{
+    margin-left: 920px;
+    border-bottom: rgb(236, 234, 234) solid;
+    width: 190px;
+}
+#six{
+    margin-top: 30px;
+    margin-right: 82px;
+    text-align: right;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#seven{
+    margin-left : 900px;
+    border: solid rgb(133, 64, 168);
+    text-align: center;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-top: 20px;
+    margin-right: 130px;
+    margin-top: 30px;
+    background-color:rgb(133, 64, 168);
+    color: rgb(245, 239, 239);
+    font-family: Arial, Helvetica, sans-serif;
+}
+img{
+    margin-top: -500px;
+}
+#eight{
+    text-align: center;
+    color: rgb(238, 232, 232);
+    font-size: large;
+    margin-top: 10px;
+}
